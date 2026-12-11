@@ -1,12 +1,12 @@
 {
-  "version": "0.0.8",
+  "version": "0.0.9",
   "datum": "2026-12-11",
-  "hinweise": "Mehrere Barcodes nacheinander scannen; eigenes Cover per Foto oder Bild.",
+  "hinweise": "Mehrere Ausgaben je Titel (z. B. DVD und Blu-ray, mit Edition); offizielle Cover für Bücher und Musik.",
   "dateien": {
     "android": {
-      "url": "https://github.com/SammiElPadre/Regal/releases/download/v0.0.8/Regal-0.0.8.apk",
-      "sha256": "fd13ce34e254f9b2e96f1734312bf0fc62b1b063e06a0497d17f6488e05b891b",
-      "groesse": 16366715
+      "url": "https://github.com/SammiElPadre/Regal/releases/download/v0.0.9/Regal-0.0.9.apk",
+      "sha256": "b04b3eb5bcb90ce89aa6cc29f6d95bc57b570ff9dbb326adb62132532a84a5d0",
+      "groesse": 16481403
     }
   }
 }
