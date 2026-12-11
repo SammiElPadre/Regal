@@ -1,12 +1,12 @@
 {
-  "version": "0.0.6",
+  "version": "0.0.7",
   "datum": "2026-12-11",
-  "hinweise": "Filme, Musik und Spiele werden über den Titel gesucht (Wikidata), nicht mehr über den Barcode; die Nummer wird trotzdem gespeichert. Update-Knöpfe im App-Design.",
+  "hinweise": "Stand „Fertig“ entfällt; Einträge mit „Fertig“ stehen danach auf Gelesen, Gehört, Gesehen oder Gespielt.",
   "dateien": {
     "android": {
-      "url": "https://github.com/SammiElPadre/Regal/releases/download/v0.0.6/Regal-0.0.6.apk",
-      "sha256": "688f94b446e7f9dce2a3a87707c85b80984888c35d35117d740715706f18f71e",
-      "groesse": 16284687
+      "url": "https://github.com/SammiElPadre/Regal/releases/download/v0.0.7/Regal-0.0.7.apk",
+      "sha256": "48655b181450a553fdb0c364f9fdbd054afadad4f74c3f1310307dff709d6dba",
+      "groesse": 16284683
     }
   }
 }
