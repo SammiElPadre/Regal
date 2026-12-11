@@ -1,12 +1,12 @@
 {
-  "version": "0.0.11",
+  "version": "0.0.12",
   "datum": "2026-12-11",
-  "hinweise": "Geräteabgleich im eigenen WLAN: Geräte per QR-Code oder Code koppeln, Änderungen gleichen sich bei geöffneter App ab, Konflikte zum Auflösen. Sammlungen live mit Freunden im selben WLAN zeigen (nur ansehen).",
+  "hinweise": "Scannen ohne Zwischenschritt: Bücher kommen mit Angaben und Cover direkt in die Sammlung, der Serien-Scan trägt alles selbst ein. Bearbeiten geht danach im Eintrag.",
   "dateien": {
     "android": {
-      "url": "https://github.com/SammiElPadre/Regal/releases/download/v0.0.11/Regal-0.0.11.apk",
-      "sha256": "460671d849e43f44e28f09cd533a3914c53e51506b012a1eaae74976563a8568",
-      "groesse": 18889935
+      "url": "https://github.com/SammiElPadre/Regal/releases/download/v0.0.12/Regal-0.0.12.apk",
+      "sha256": "abc6e5beb7499416cd0b3b08d98e692007b412bfac0c0f20a2a6aee9dc207c6b",
+      "groesse": 18906319
     }
   }
 }
