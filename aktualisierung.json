@@ -1,12 +1,12 @@
 {
-  "version": "0.0.12",
+  "version": "0.0.13",
   "datum": "2026-12-11",
-  "hinweise": "Scannen ohne Zwischenschritt: Bücher kommen mit Angaben und Cover direkt in die Sammlung, der Serien-Scan trägt alles selbst ein. Bearbeiten geht danach im Eintrag.",
+  "hinweise": "Geteilte Sammlungen leichter finden: links unter „Geteilt mit dir“ und mit „Ansehen“ direkt aus der Live-Ansicht. Ohne Namen heißt eine Live-Sammlung nach dem Gerät, von dem sie kommt.",
   "dateien": {
     "android": {
-      "url": "https://github.com/SammiElPadre/Regal/releases/download/v0.0.12/Regal-0.0.12.apk",
-      "sha256": "abc6e5beb7499416cd0b3b08d98e692007b412bfac0c0f20a2a6aee9dc207c6b",
-      "groesse": 18906319
+      "url": "https://github.com/SammiElPadre/Regal/releases/download/v0.0.13/Regal-0.0.13.apk",
+      "sha256": "5dea2b5b8417080c2cff3f8d703effa62040a8392dcd47b299cf15546b8250e7",
+      "groesse": 18939087
     }
   }
 }
