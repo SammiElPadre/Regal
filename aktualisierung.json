@@ -1,12 +1,12 @@
 {
-  "version": "0.0.7",
+  "version": "0.0.8",
   "datum": "2026-12-11",
-  "hinweise": "Stand „Fertig“ entfällt; Einträge mit „Fertig“ stehen danach auf Gelesen, Gehört, Gesehen oder Gespielt.",
+  "hinweise": "Mehrere Barcodes nacheinander scannen; eigenes Cover per Foto oder Bild.",
   "dateien": {
     "android": {
-      "url": "https://github.com/SammiElPadre/Regal/releases/download/v0.0.7/Regal-0.0.7.apk",
-      "sha256": "48655b181450a553fdb0c364f9fdbd054afadad4f74c3f1310307dff709d6dba",
-      "groesse": 16284683
+      "url": "https://github.com/SammiElPadre/Regal/releases/download/v0.0.8/Regal-0.0.8.apk",
+      "sha256": "fd13ce34e254f9b2e96f1734312bf0fc62b1b063e06a0497d17f6488e05b891b",
+      "groesse": 16366715
     }
   }
 }
