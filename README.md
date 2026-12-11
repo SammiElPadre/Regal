@@ -1,6 +1,6 @@
-# Sammilabs Regal – Installationspakete
+# Sammilabs Bibliothek – Installationspakete
 
-Hier liegen nur die fertigen Installationspakete von Sammilabs Regal für Android und Windows
+Hier liegen nur die fertigen Installationspakete von Sammilabs Bibliothek für Android und Windows
 sowie die Datei `aktualisierung.json`, aus der die App neue Versionen erfährt.
 
 Die App lädt diese Datei nur, wenn in den Einstellungen die Update-Suche benutzt wird.
