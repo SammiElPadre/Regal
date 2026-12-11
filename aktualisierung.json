@@ -1,12 +1,12 @@
 {
-  "version": "0.0.9",
+  "version": "0.0.10",
   "datum": "2026-12-11",
-  "hinweise": "Mehrere Ausgaben je Titel (z. B. DVD und Blu-ray, mit Edition); offizielle Cover für Bücher und Musik.",
+  "hinweise": "Mehrere Sammlungen und Etiketten; Sammlung als Datei teilen (ohne Ausleihen, Standorte und Notizen) und geteilte Sammlungen ansehen.",
   "dateien": {
     "android": {
-      "url": "https://github.com/SammiElPadre/Regal/releases/download/v0.0.9/Regal-0.0.9.apk",
-      "sha256": "b04b3eb5bcb90ce89aa6cc29f6d95bc57b570ff9dbb326adb62132532a84a5d0",
-      "groesse": 16481403
+      "url": "https://github.com/SammiElPadre/Regal/releases/download/v0.0.10/Regal-0.0.10.apk",
+      "sha256": "a186f545d4e82eb4034ac2e7cb80a625dd558bb4730d50764c3f3d0ff363fea4",
+      "groesse": 16661627
     }
   }
 }
