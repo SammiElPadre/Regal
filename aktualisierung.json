@@ -1,0 +1,12 @@
+{
+  "version": "0.0.4",
+  "datum": "2026-12-11",
+  "hinweise": "Erste Fassung mit Updater: Sammlung, Detailansicht, Ausleihen, Sicherung, Online-Angaben (optional), Scan-Diagnose.",
+  "dateien": {
+    "android": {
+      "url": "https://github.com/SammiElPadre/Regal/releases/download/v0.0.4/Regal-0.0.4.apk",
+      "sha256": "1e260f3bdd127728291c987c8eaa47ec0221f0758dcdb02e03cd1b1d3ffd3688",
+      "groesse": 16186383
+    }
+  }
+}
