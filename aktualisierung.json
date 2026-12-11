@@ -1,12 +1,12 @@
 {
-  "version": "0.0.10",
+  "version": "0.0.11",
   "datum": "2026-12-11",
-  "hinweise": "Mehrere Sammlungen und Etiketten; Sammlung als Datei teilen (ohne Ausleihen, Standorte und Notizen) und geteilte Sammlungen ansehen.",
+  "hinweise": "Geräteabgleich im eigenen WLAN: Geräte per QR-Code oder Code koppeln, Änderungen gleichen sich bei geöffneter App ab, Konflikte zum Auflösen. Sammlungen live mit Freunden im selben WLAN zeigen (nur ansehen).",
   "dateien": {
     "android": {
-      "url": "https://github.com/SammiElPadre/Regal/releases/download/v0.0.10/Regal-0.0.10.apk",
-      "sha256": "a186f545d4e82eb4034ac2e7cb80a625dd558bb4730d50764c3f3d0ff363fea4",
-      "groesse": 16661627
+      "url": "https://github.com/SammiElPadre/Regal/releases/download/v0.0.11/Regal-0.0.11.apk",
+      "sha256": "460671d849e43f44e28f09cd533a3914c53e51506b012a1eaae74976563a8568",
+      "groesse": 18889935
     }
   }
 }
