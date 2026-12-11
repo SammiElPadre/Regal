@@ -1,12 +1,12 @@
 {
-  "version": "0.0.5",
+  "version": "0.0.6",
   "datum": "2026-12-11",
-  "hinweise": "Filme und Spiele: Barcode über UPCitemdb, Angaben über die Wikidata-Titelsuche (beides einzeln einschaltbar). Treffer scrollen ins Bild.",
+  "hinweise": "Filme, Musik und Spiele werden über den Titel gesucht (Wikidata), nicht mehr über den Barcode; die Nummer wird trotzdem gespeichert. Update-Knöpfe im App-Design.",
   "dateien": {
     "android": {
-      "url": "https://github.com/SammiElPadre/Regal/releases/download/v0.0.5/Regal-0.0.5.apk",
-      "sha256": "f1752c8d9c35747b87631bab6971fa08ab962f9e301b77d996c1a1f904e2b9a3",
-      "groesse": 16333843
+      "url": "https://github.com/SammiElPadre/Regal/releases/download/v0.0.6/Regal-0.0.6.apk",
+      "sha256": "688f94b446e7f9dce2a3a87707c85b80984888c35d35117d740715706f18f71e",
+      "groesse": 16284687
     }
   }
 }
