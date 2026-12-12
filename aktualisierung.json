@@ -1,12 +1,17 @@
 {
-  "version": "0.0.13",
-  "datum": "2026-12-11",
-  "hinweise": "Geteilte Sammlungen leichter finden: links unter „Geteilt mit dir“ und mit „Ansehen“ direkt aus der Live-Ansicht. Ohne Namen heißt eine Live-Sammlung nach dem Gerät, von dem sie kommt.",
+  "version": "1.0.0",
+  "datum": "2026-12-12",
+  "hinweise": "Version 1.0: Die App heißt jetzt Sammilabs Bibliothek. Größere Tippziele, die Zurück-Taste schließt offene Dialoge, und viele Ansichten passen bei großer Schrift und kleinen Fenstern besser. Neu für Windows: Installer für x64.",
   "dateien": {
     "android": {
-      "url": "https://github.com/SammiElPadre/Regal/releases/download/v0.0.13/Regal-0.0.13.apk",
-      "sha256": "5dea2b5b8417080c2cff3f8d703effa62040a8392dcd47b299cf15546b8250e7",
-      "groesse": 18939087
+      "url": "https://github.com/SammiElPadre/Regal/releases/download/v1.0.0/Sammilabs-Bibliothek-1.0.0.apk",
+      "sha256": "c12954c00130ee5e5650dda7adb9c2c3f1a3ebdb166a9c03f03f0bfe55afaa3a",
+      "groesse": 18988287
+    },
+    "windows-x64": {
+      "url": "https://github.com/SammiElPadre/Regal/releases/download/v1.0.0/Sammilabs-Bibliothek_1.0.0_x64-setup.exe",
+      "sha256": "5e1435200f8985b01abdedfe7569a970e37cb266780c77210a7f7b7ae283ce6a",
+      "groesse": 3605931
     }
   }
 }
