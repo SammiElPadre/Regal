@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "datum": "2026-12-12",
-  "hinweise": "Version 1.0: Die App heißt jetzt Sammilabs Bibliothek. Größere Tippziele, die Zurück-Taste schließt offene Dialoge, und viele Ansichten passen bei großer Schrift und kleinen Fenstern besser. Neu für Windows: Installer für x64.",
+  "hinweise": "Version 1.0: Die App heißt jetzt Sammilabs Bibliothek. Größere Tippziele, die Zurück-Taste schließt offene Dialoge, und viele Ansichten passen bei großer Schrift und kleinen Fenstern besser. Neu für Windows: Installer für x64. Neu: Linux (x64) als AppImage und deb.",
   "dateien": {
     "android": {
       "url": "https://github.com/SammiElPadre/Regal/releases/download/v1.0.0/Sammilabs-Bibliothek-1.0.0.apk",
@@ -12,6 +12,16 @@
       "url": "https://github.com/SammiElPadre/Regal/releases/download/v1.0.0/Sammilabs-Bibliothek_1.0.0_x64-setup.exe",
       "sha256": "5e1435200f8985b01abdedfe7569a970e37cb266780c77210a7f7b7ae283ce6a",
       "groesse": 3605931
+    },
+    "linux-appimage": {
+      "url": "https://github.com/SammiElPadre/Regal/releases/download/v1.0.0/Sammilabs-Bibliothek_1.0.0_amd64.AppImage",
+      "sha256": "b18bf8fa601a0c9b4271550d0d9fd5d79cca280e7493ffed75216bb2230e46f4",
+      "groesse": 83331576
+    },
+    "linux-deb": {
+      "url": "https://github.com/SammiElPadre/Regal/releases/download/v1.0.0/Sammilabs-Bibliothek_1.0.0_amd64.deb",
+      "sha256": "93e9daf796671a6e32b54a2860b5e30f2bae39f78b09405ea0d7152482e051ab",
+      "groesse": 5177356
     }
   }
 }
