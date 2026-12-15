@@ -1,27 +1,27 @@
 {
-  "version": "1.0.1",
-  "datum": "2026-12-13",
-  "hinweise": "Zuverlässigerer Abgleich zwischen deinen Geräten: Änderungen an Genres und Etiketten werden vollständig übertragen, und wenn etwas auf einem Gerät gelöscht und auf einem anderen geändert wurde, fragt die App jetzt in jedem Fall nach, was gelten soll.",
+  "version": "1.0.3",
+  "datum": "2026-12-15",
+  "hinweise": "Neu: Vorhandene Listen übernehmen – Bücher, Musik, Filme und Spiele lassen sich aus einer CSV- oder Excel-Datei (.xlsx) importieren, etwa aus einer eigenen Tabelle oder einem Export aus Goodreads. Ein Probelauf zeigt vorher, was neu ist und was schon vorhanden ist; Bestehendes bleibt unverändert. Außerdem eine dunkle Darstellung (wie das System, hell oder dunkel). Seit 1.0.2: Bücher über den Titel suchen und die eigene Ausgabe wählen, Oberfläche auch auf Englisch, Französisch, Spanisch, Italienisch und Portugiesisch.",
   "dateien": {
     "android": {
-      "url": "https://github.com/SammiElPadre/Regal/releases/download/v1.0.1/Sammilabs-Bibliothek-1.0.1.apk",
-      "sha256": "8b865690be94497acd15a5e45138ea1c0968045c686d5141f2807b8294d01eb3",
-      "groesse": 18988487
+      "url": "https://github.com/SammiElPadre/Regal/releases/download/v1.0.3/Sammilabs-Bibliothek-1.0.3.apk",
+      "sha256": "0f10700dd9372e63a7dfd94d54c8d42986c0dc3e32108f8680c73a78e40e286e",
+      "groesse": 19365407
     },
     "windows-x64": {
-      "url": "https://github.com/SammiElPadre/Regal/releases/download/v1.0.1/Sammilabs-Bibliothek_1.0.1_x64-setup.exe",
-      "sha256": "d1e3c53cbf066f754d458749c6db020991cf9856ed7f454666b08e4d80764124",
-      "groesse": 3603305
+      "url": "https://github.com/SammiElPadre/Regal/releases/download/v1.0.3/Sammilabs-Bibliothek_1.0.3_x64-setup.exe",
+      "sha256": "329c061eb52d23bdb93908f2754fb695f1bd900f736fa843f840e5b43d1eccf6",
+      "groesse": 3763613
     },
     "linux-appimage": {
-      "url": "https://github.com/SammiElPadre/Regal/releases/download/v1.0.1/Sammilabs-Bibliothek_1.0.1_amd64.AppImage",
-      "sha256": "f25177f6c97483dd4ba0be5080720b14c4cea5ace2e9435ae1302dd297ee793e",
-      "groesse": 83335672
+      "url": "https://github.com/SammiElPadre/Regal/releases/download/v1.0.3/Sammilabs-Bibliothek_1.0.3_amd64.AppImage",
+      "sha256": "4ab20503122daf70528a32b19e9f7f7a24b75dc2f4b30bceb54d4be701350473",
+      "groesse": 83524088
     },
     "linux-deb": {
-      "url": "https://github.com/SammiElPadre/Regal/releases/download/v1.0.1/Sammilabs-Bibliothek_1.0.1_amd64.deb",
-      "sha256": "0b4491f2a13f817bd6e94cbf24b3dff7667d4225181b92746c30524ca8963d0c",
-      "groesse": 5176874
+      "url": "https://github.com/SammiElPadre/Regal/releases/download/v1.0.3/Sammilabs-Bibliothek_1.0.3_amd64.deb",
+      "sha256": "f2eb562a13baba8d630908c69b6078bd53d1b905561f052cfbc24a1334586b17",
+      "groesse": 5383518
     }
   }
 }
